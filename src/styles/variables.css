@@ -1,0 +1,64 @@
+:root {
+  /* Blue Accent Palette */
+  --blue-primary: #3b82f6;
+  --blue-secondary: #60a5fa;
+  --blue-dark: #1e40af;
+  --blue-light: #93c5fd;
+  
+  /* Slate Palette */
+  --slate-dark: #0f172a;
+  --slate-medium: #1e293b;
+  --slate-light: #334155;
+  --slate-lighter: #475569;
+  
+  /* Backgrounds */
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-tertiary: #334155;
+  --bg-card: #1e293b;
+  --bg-input: rgba(255, 255, 255, 0.05);
+  
+  /* Text Colors */
+  --text-primary: #f8fafc;
+  --text-secondary: #e2e8f0;
+  --text-muted: #94a3b8;
+  
+  /* Borders & Shadows */
+  --border-radius: 12px;
+  --border-radius-sm: 8px;
+  --border-radius-btn: 6px;
+  --box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --box-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.2s ease;
+  --transition-slow: 0.3s ease;
+  
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  
+  /* Typography */
+  --font-size-base: 16px;
+  --font-size-sm: 14px;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, var(--blue-primary), var(--blue-dark));
+  --gradient-secondary: linear-gradient(135deg, var(--blue-secondary), var(--blue-light));
+  
+  /* Glass Effect */
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-backdrop: backdrop-filter: blur(10px);
+  
+  /* Misc */
+  --todo-completed-opacity: 0.6;
+  --todo-completed-text-color: var(--text-muted);
+}

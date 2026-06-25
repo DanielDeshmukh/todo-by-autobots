@@ -1,0 +1,40 @@
+.todo-filter {
+  display: flex;
+  gap: 8px;
+  margin: 16px 0;
+  justify-content: center;
+}
+
+.filter-button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: #f1f5f9;
+  color: #334155;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.filter-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 8px -2px rgba(0, 0, 0, 0.15);
+}
+
+.filter-button.active {
+  background-color: #3b82f6;
+  color: white;
+  font-weight: 700;
+}
+
+.filter-button.active:hover {
+  background-color: #1e40af;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 10px -3px rgba(59, 130, 246, 0.4);
+}
+
+.filter-button:not(.active):hover {
+  background-color: #e2e8f0;
+}
